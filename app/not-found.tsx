@@ -36,7 +36,7 @@ export default function NotFound() {
           className="mt-6 max-w-lg text-base leading-relaxed text-muted md:text-lg"
         >
           <span className="text-red-500">Error:</span> la ressource demandée
-          n'existe pas. Vérifie l'URL ou reviens à l'accueil.
+          n'existe pas. Vérifiez l'URL ou revenez à l'accueil.
         </motion.p>
 
         {/* Sortie simulée */}

@@ -44,7 +44,7 @@ export default function ContactPage() {
           >
             <p className="text-muted">
               Une idée de projet, une collaboration, une simple question ?
-              Écris-moi, je réponds sous 24h.
+              Écrivez-moi .
             </p>
 
             <div className="space-y-3">

@@ -42,13 +42,13 @@ export default function ContactPage() {
         const data = await response.json().catch(() => ({}));
         setErrorMsg(
           data?.errors?.[0]?.message ??
-            "Une erreur est survenue. Réessaie ou écris-moi directement."
+            "Une erreur est survenue. Réessaiez ou écrivez-moi directement."
         );
         setState("error");
       }
     } catch {
       setErrorMsg(
-        "Impossible d'envoyer le message. Vérifie ta connexion ou écris-moi directement."
+        "Impossible d'envoyer le message. Vérifiez votre connexion ou écrivez-moi directement."
       );
       setState("error");
     }
@@ -64,7 +64,7 @@ export default function ContactPage() {
             <div className="space-y-6">
               <p className="text-base leading-relaxed text-muted">
                 Une idée de projet, une collaboration, une simple question ?
-                Écris-moi, je réponds sous 24h.
+                Écrivez-moi.
               </p>
 
               <div className="space-y-3">
@@ -179,13 +179,13 @@ export default function ContactPage() {
                   animate={{ opacity: 1 }}
                   className="text-sm text-accent"
                 >
-                  Merci, je te réponds sous 24h.
+                  Merci, je vous réponds dans le plus bref délai .
                 </motion.p>
               )}
 
               <p className="text-xs text-muted">
-                En envoyant ce message, tu acceptes que tes données soient
-                traitées pour me permettre de te répondre. Aucune donnée n'est
+                En envoyant ce message, vous acceptez que vos données seront
+                traitées pour me permettre de vous répondre. Aucune donnée n'est
                 revendue ni transmise à des tiers.
               </p>
             </motion.form>

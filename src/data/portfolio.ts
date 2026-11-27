@@ -42,15 +42,15 @@ export const portfolio: Portfolio = {
   tagline:
     "Je construis des interfaces modernes et performantes. Bienvenue dans mon espace.",
   bio: [
-    "Développeur fullstack passionné depuis 6 ans, je conçois des applications web robustes et des interfaces soignées.",
+    "Développeur fullstack, je conçois des applications web robustes et des interfaces soignées.",
     "J'aime les architectures simples, le code lisible et les produits qui résolvent de vrais problèmes.",
     "En dehors du code, je contribue à des projets open source et j'écris sur mon blog technique.",
   ],
-  email: "alex@exemple.com",
-  github: "https://github.com/alexmartin",
+  email: "nirinarandrianasolo36@gmail.com",
+  github: "https://github.com/fitanirina",
   linkedin: "https://linkedin.com/in/alexmartin",
   cvUrl: "/cv.pdf",
-  location: "Paris, France",
+  location: "Antananarivo, Madagascar",
 
   featured: {
     name: "Atlas Dashboard",
@@ -127,7 +127,7 @@ export const portfolio: Portfolio = {
 
   experiences: [
     {
-      role: "Développeur Fullstack Senior",
+      role: "Développeur Fullstack junior",
       company: "TechCorp",
       period: "2023 — aujourd'hui",
       description:
@@ -152,15 +152,15 @@ export const portfolio: Portfolio = {
   skills: [
     {
       category: "Frontend",
-      items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+      items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "HTML/CSS", "Javascript"],
     },
     {
       category: "Backend",
-      items: ["Node.js", "Express", "PostgreSQL", "Redis", "Prisma"],
+      items: ["Node.js", "Python - Django", "PostgreSQL", "Java - SpringBoot", "PHP - Laravel", "Kotlin"],
     },
     {
       category: "Outils",
-      items: ["Git", "Docker", "Vercel", "Vitest", "Playwright"],
+      items: ["Git", "Docker", "Android Studio", "Figma", "Trello", "Eclipse"],
     },
   ],
 };
