@@ -7,7 +7,7 @@ import { portfolio } from "@/data/portfolio";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const text = `© ${year} — Fait avec Next.js & Tailwind`;
+  const text = `© ${year} — Tous droits réservés`;
 
   const ref = useRef<HTMLParagraphElement>(null);
   const inView = useInView(ref, { once: true });
