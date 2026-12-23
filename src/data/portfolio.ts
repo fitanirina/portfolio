@@ -55,13 +55,13 @@ export const portfolio: Portfolio = {
   location: "Antananarivo, Madagascar",
 
   featured: {
-    name: "Saka sy voalavo",
-    description: "Une application web pour jouer au jeu du chat et de la souris.",
+    name: "AquaPi",
+    description: "Une application de gestion aquacole.",
     longDescription:
-      "C'est un jeu du chat et de la souris qui utilise l'intelligence artificielle pour faire réagir les personnages. Le projet permet d'explorer la prise de décision et les déplacements intelligents dans un jeu.",
-    tech: ["Python"],
-    url: "https://github.com/fitanirina/Saka-sy-voalavo.git",
-    repo: "https://github.com/fitanirina/Saka-sy-voalavo.git",
+      "AquaPi est une application de gestion aquacole qui centralise le suivi des bassins, de la qualité de l’eau, de la production et des opérations d’exploitation.",
+    tech: ["PHP", "Laravel", "MySQL", "JavaScript"],
+    url: "https://github.com/fitanirina/AquaPi.git",
+    repo: "https://github.com/fitanirina/AquaPi.git",
     year: "2026",
     status: "en cours",
   },
@@ -69,15 +69,29 @@ export const portfolio: Portfolio = {
   formspreeUrl: "https://formspree.io/f/xqpqnvek",
 
   stack: [
-    "Python",
-    "MiniMax",
-    "IA"
+    "PHP",
+    "Laravel",
+    "Blade",
+    "MySQL",
+    "JavaScript",
+    "HTML/CSS"
   ],
 
   status: "Disponible",
-  latestProject: "Saka sy voalavo",
+  latestProject: "AquaPi",
 
   projects: [
+    {
+      name: "AquaPi",
+      description: "Une application de gestion aquacole.",
+      longDescription:
+      "AquaPi est une application de gestion aquacole qui centralise le suivi des bassins, de la qualité de l’eau, de la production et des opérations d’exploitation.",
+      tech: ["PHP", "Laravel", "MySQL", "JavaScript"],
+      url: "https://github.com/fitanirina/AquaPi.git",
+      repo: "https://github.com/fitanirina/AquaPi.git",
+      year: "2026",
+      status: "en cours",
+    },
     {
       name: "Portfolio",
       description: "Mon site portfolio pour présenter mes projets et mon travail.",
