@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { portfolio } from "@/data/portfolio";
+import { usePortfolio } from "./PortfolioProvider";
 
 function Cell({
   index,
@@ -52,6 +52,8 @@ function Label({ children }: { children: React.ReactNode }) {
 }
 
 export default function TerminalSection() {
+  const { portfolio } = usePortfolio();
+
   return (
     <section className="mx-auto max-w-5xl px-4 pb-24">
       <motion.p

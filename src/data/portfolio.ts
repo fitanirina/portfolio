@@ -7,6 +7,8 @@ export type Project = {
   repo: string;
   year: string;
   status: "terminé" | "en cours" | "archivé";
+  githubId?: number;
+  syncWithGitHub?: boolean;
 };
 
 export type Experience = {
@@ -48,7 +50,7 @@ export const portfolio: Portfolio = {
   ],
   email: "nirinarandrianasolo36@gmail.com",
   github: "https://github.com/fitanirina",
-  linkedin: "www.linkedin.com/in/nirina-randrianasolo",
+  linkedin: "https://www.linkedin.com/in/nirina-randrianasolo",
   cvUrl: "/cv.pdf",
   location: "Antananarivo, Madagascar",
 
@@ -82,7 +84,7 @@ export const portfolio: Portfolio = {
       longDescription:
         "C'est mon portfolio personnel en ligne qui rassemble mes projets, mes compétences et mon parcours. Il permet aux recruteurs ou aux visiteurs de voir facilement ce que je sais faire.",
       tech: ["TypeScript", "CSS", "Javascript"],
-      url: "portfolio-2ani.vercel.app",
+      url: "https://portfolio-2ani.vercel.app",
       repo: "https://github.com/fitanirina/portfolio.git",
       year: "2026",
       status: "terminé",

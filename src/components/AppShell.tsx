@@ -6,6 +6,7 @@ import Footer from "./Footer";
 import CommandPalette from "./CommandPalette";
 import ScrollProgress from "./ScrollProgress";
 import AnimatedBackground from "./AnimatedBackground";
+import { PortfolioProvider } from "./PortfolioProvider";
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const [paletteOpen, setPaletteOpen] = useState(false);
@@ -22,17 +23,19 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <div className="relative flex min-h-screen flex-col">
-      <AnimatedBackground />
-      <div className="scanline" />
-      <ScrollProgress />
-      <Header onOpenPalette={() => setPaletteOpen(true)} />
-      <main className="relative z-10 flex-1">{children}</main>
-      <Footer />
-      <CommandPalette
-        open={paletteOpen}
-        onClose={() => setPaletteOpen(false)}
-      />
-    </div>
+    <PortfolioProvider>
+      <div className="relative flex min-h-screen flex-col">
+        <AnimatedBackground />
+        <div className="scanline" />
+        <ScrollProgress />
+        <Header onOpenPalette={() => setPaletteOpen(true)} />
+        <main className="relative z-10 flex-1">{children}</main>
+        <Footer />
+        <CommandPalette
+          open={paletteOpen}
+          onClose={() => setPaletteOpen(false)}
+        />
+      </div>
+    </PortfolioProvider>
   );
 }

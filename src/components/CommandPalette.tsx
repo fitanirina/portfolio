@@ -14,8 +14,8 @@ import {
   User,
 } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./BrandIcons";
-import { portfolio } from "@/data/portfolio";
 import { useTheme } from "./ThemeToggle";
+import { usePortfolio } from "./PortfolioProvider";
 
 type Command = {
   id: string;
@@ -34,6 +34,7 @@ export default function CommandPalette({ open, onClose }: Props) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
   const { isDark, toggle } = useTheme();
+  const { portfolio } = usePortfolio();
   const inputRef = useRef<HTMLInputElement>(null);
   const router = useRouter();
 

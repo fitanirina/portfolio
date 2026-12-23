@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { Search } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./BrandIcons";
-import { portfolio } from "@/data/portfolio";
+import { usePortfolio } from "./PortfolioProvider";
 import ThemeToggle from "./ThemeToggle";
 import ScrambleText from "./ScrambleText";
 
@@ -22,6 +22,7 @@ type Props = {
 
 export default function Header({ onOpenPalette }: Props) {
   const pathname = usePathname();
+  const { portfolio } = usePortfolio();
 
   return (
     <motion.header

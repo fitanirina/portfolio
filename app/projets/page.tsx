@@ -2,10 +2,10 @@
 
 import { motion } from "framer-motion";
 import { ExternalLink, GitFork } from "lucide-react";
-import { portfolio } from "@/data/portfolio";
 import PageTransition from "@/components/PageTransition";
 import SectionTitle from "@/components/SectionTitle";
 import RevealOnScroll from "@/components/RevealOnScroll";
+import { usePortfolio } from "@/components/PortfolioProvider";
 
 const statusClass = (status: string) => {
   if (status === "en cours") return "badge badge-secondary";
@@ -14,6 +14,8 @@ const statusClass = (status: string) => {
 };
 
 export default function ProjetsPage() {
+  const { portfolio } = usePortfolio();
+
   return (
     <PageTransition>
       <div className="mx-auto max-w-5xl px-4 py-16">

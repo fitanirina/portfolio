@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion, useInView } from "framer-motion";
-import { portfolio } from "@/data/portfolio";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -57,6 +56,12 @@ export default function Footer() {
               className="link-underline font-medium transition-colors hover:text-accent"
             >
               Contact
+            </Link>
+            <Link
+              href="/admin"
+              className="link-underline font-medium transition-colors hover:text-accent"
+            >
+              Admin
             </Link>
           </nav>
         </div>

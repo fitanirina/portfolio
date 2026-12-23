@@ -4,14 +4,15 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, Send, CheckCircle, AlertCircle } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
-import { portfolio } from "@/data/portfolio";
 import PageTransition from "@/components/PageTransition";
 import SectionTitle from "@/components/SectionTitle";
 import RevealOnScroll from "@/components/RevealOnScroll";
+import { usePortfolio } from "@/components/PortfolioProvider";
 
 type FormState = "idle" | "loading" | "sent" | "error";
 
 export default function ContactPage() {
+  const { portfolio } = usePortfolio();
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [state, setState] = useState<FormState>("idle");
   const [errorMsg, setErrorMsg] = useState("");

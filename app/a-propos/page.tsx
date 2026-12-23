@@ -2,12 +2,14 @@
 
 import { motion } from "framer-motion";
 import { MapPin, Mail } from "lucide-react";
-import { portfolio } from "@/data/portfolio";
 import PageTransition from "@/components/PageTransition";
 import SectionTitle from "@/components/SectionTitle";
 import RevealOnScroll from "@/components/RevealOnScroll";
+import { usePortfolio } from "@/components/PortfolioProvider";
 
 export default function AProposPage() {
+  const { portfolio } = usePortfolio();
+
   return (
     <PageTransition>
       <div className="mx-auto max-w-5xl px-4 py-16">

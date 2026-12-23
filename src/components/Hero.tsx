@@ -4,20 +4,24 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
-import { portfolio } from "@/data/portfolio";
 import MagneticButton from "./MagneticButton";
-
-const SEQUENCE = [
-  { command: "whoami", output: portfolio.name, type: "text" as const },
-  { command: "cat status.txt", output: portfolio.status, type: "status" as const },
-];
+import { usePortfolio } from "./PortfolioProvider";
 
 export default function Hero() {
+  const { portfolio } = usePortfolio();
+  const sequence = [
+    { command: "whoami", output: portfolio.name, type: "text" as const },
+    {
+      command: "cat status.txt",
+      output: portfolio.status,
+      type: "status" as const,
+    },
+  ];
   const [step, setStep] = useState(0);
   const [typed, setTyped] = useState("");
 
-  const done = step >= SEQUENCE.length;
-  const currentCommand = SEQUENCE[step]?.command ?? "";
+  const done = step >= sequence.length;
+  const currentCommand = sequence[step]?.command ?? "";
 
   useEffect(() => {
     if (done) return;
@@ -53,7 +57,7 @@ export default function Hero() {
 
         {/* Contenu */}
         <div className="space-y-2 p-5 text-sm md:text-base">
-          {SEQUENCE.slice(0, step).map((item, i) => (
+          {sequence.slice(0, step).map((item, i) => (
             <div key={i}>
               <p className="font-medium text-muted">
                 <span className="text-accent">$</span> {item.command}
