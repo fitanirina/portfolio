@@ -46,7 +46,7 @@ export async function PUT(request: Request) {
       body.portfolio,
       [...new Set(body.hiddenRepositories as number[])],
     );
-    revalidateTag("github-portfolio", { expire: 0 });
+    revalidateTag("github-portfolio");
     return NextResponse.json({ saved: true });
   } catch (error) {
     console.error("Admin portfolio update failed:", error);
